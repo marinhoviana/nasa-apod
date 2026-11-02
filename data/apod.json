@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-11-02",
+    "title": {
+      "en": "NASA Science",
+      "pt": "Ciência da NASA"
+    },
+    "explanation": {
+      "en": "What’s causing this unusually long cloud on Mars? Known as the Arsia Mons Elongated Cloud (AMEC) and first recorded by NASA’s Viking Orbiter 2 in 1977, the strange cloud has been imaged in greater detail more recently by ESA’s robotic Mars Express spacecraft. The featured image is from 2018. The cloud forms only during spring and summer seasons and then only during morning hours. Made of water-ice, the most familiar process that causes cloud crystals to form around bits of dust would fail due to the thinness and lack of dust high in the Martian atmosphere. Leading speculation holds that dust is not involved. After the cloud forms near the volcano Arsia Mons, wind blows the cloud downstream — creating a tail that can extend over 1500 kilometers. Efforts to better understand AMECs will continue, an understanding that may bolster a more complete view of cloud formation on Earth.Tomorrow's picture: eyeing a cat\t\t\t\t\t\t",
+      "pt": "O que está causando esta nuvem incomumente longa em Marte? Conhecida como Nuvem Alongada de Arsia Mons (AMEC) e registada pela primeira vez pela Viking Orbiter 2 da NASA em 1977, a estranha nuvem foi fotografada com maior detalhe mais recentemente pela sonda robótica Mars Express da ESA. A imagem em destaque é de 2018. A nuvem se forma apenas durante a primavera e o verão e apenas durante a manhã. Feito de água gelada, o processo mais familiar que causa a formação de cristais de nuvens em torno de pedaços de poeira falharia devido à espessura e à falta de poeira na atmosfera marciana. As principais especulações sustentam que a poeira não está envolvida. Depois que a nuvem se forma perto do vulcão Arsia Mons, o vento sopra a nuvem rio abaixo – criando uma cauda que pode se estender por mais de 1.500 quilômetros. Os esforços para compreender melhor os AMECs continuarão, uma compreensão que pode reforçar uma visão mais completa da formação de nuvens na Terra."
+    },
+    "media_type": "image",
+    "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
+    "hdurl": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
+    "copyright": null
+  },
+  {
     "date": "2026-10-28",
     "title": {
       "en": "NASA Science",
@@ -432,21 +447,6 @@
     "media_type": "image",
     "url": "https://apod.nasa.gov/apod/image/2609/PlutoEnhancedHiRes_NewHorizons_960.jpg",
     "hdurl": "https://apod.nasa.gov/apod/image/2609/PlutoEnhancedHiRes_NewHorizons_5000.jpg",
-    "copyright": null
-  },
-  {
-    "date": "2026-09-05",
-    "title": {
-      "en": "Chasing the Moon's Shadow",
-      "pt": "Perseguindo a sombra da lua"
-    },
-    "explanation": {
-      "en": "Chasing the shadow of a New Moon, NASA’s WB-57F high altitude research aircraft took to the skies off the coast of Iceland on August 12 to observe a total solar eclipse. At 50,000 feet the aircraft was piloted along the precisely determined path of totality to maximize its time in the Moon’s shadow. A suite of high-resolution cameras on board was able to record eclipse data from above the clouds, dust, and atmospheric water vapor that interfere with observations made closer to the ground. This view from the cockpit, taken from an inflight video, captures the solar corona emerging at the beginning of totality. The sky appears dark in the shadow of the Moon. Venus is shining left of center in the video frame, while Jupiter and Mercury are just visible to the right of the eclipsed Sun. But the sky is bright along the distant horizon below, beyond the reach of the Moon's shadow.  APOD's main NASA site is moving: From apod.nasa.gov to science.nasa.gov/apod",
-      "pt": "Perseguindo a sombra de uma Lua Nova, a aeronave de pesquisa de alta altitude WB-57F da NASA subiu aos céus da costa da Islândia em 12 de agosto para observar um eclipse solar total. A 50.000 pés, a aeronave foi pilotada ao longo do caminho precisamente determinado da totalidade para maximizar o seu tempo na sombra da Lua. Um conjunto de câmeras de alta resolução a bordo foi capaz de registrar dados de eclipses acima das nuvens, poeira e vapor de água atmosférico que interferem nas observações feitas mais próximas do solo. Esta vista da cabine, tirada de um vídeo de voo, captura a coroa solar emergindo no início da totalidade. O céu parece escuro na sombra da Lua. Vênus brilha à esquerda do centro no quadro do vídeo, enquanto Júpiter e Mercúrio são visíveis à direita do Sol eclipsado. Mas o céu brilha ao longo do horizonte distante abaixo, além do alcance da sombra da Lua.  O site principal da NASA do APOD está mudando: de apod.nasa.gov para science.nasa.gov/apod"
-    },
-    "media_type": "image",
-    "url": "https://apod.nasa.gov/apod/image/2609/2026Eclipse_WB57GoPro_Totality_H264_1024.jpg",
-    "hdurl": "https://apod.nasa.gov/apod/image/2609/2026Eclipse_WB57GoPro_Totality_H264_Abridged.jpg",
     "copyright": null
   }
 ]
