@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-11-30",
+    "title": {
+      "en": "NASA Science",
+      "pt": "Ciência da NASA"
+    },
+    "explanation": {
+      "en": "Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't occur until 2042. Taken from Dhaka, Bangladesh, last week, the featured image is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's iconic blue glow. The full Moon captured, known in some cultures as a Beaver Moon, was slightly closer than usual, causing its larger-than-usual appearance known as a supermoon.Tomorrow's picture: open space\t\t\t\t\t\t",
+      "pt": "Às vezes, a Lua visita as Plêiades. Tecnicamente, isto significa que a órbita da nossa Lua a leva quase à frente do famoso aglomerado estelar das Plêiades, que está muito distante. O termo técnico para o evento é conjunção, e a Lua é famosa por suas passagens perto de todos os planetas e de várias estrelas brilhantes bem conhecidas. A órbita inclinada e em precessão da Lua torna as ocultações - quando ela passa diretamente em frente de parte do aglomerado estelar das Sete Irmãs - agrupadas, com a época atual começando em 2023 e continuando mensalmente até 2029. Depois disso, porém, a próxima ocultação não ocorrerá até 2042. Tirada de Dhaka, Bangladesh, na semana passada, a imagem apresentada é uma composição onde exposições anteriores das Plêiades tiradas nas proximidades foram adicionadas digitalmente para trazer à tona o icônico brilho azul do aglomerado de estrelas. A Lua cheia capturada, conhecida em algumas culturas como Lua do Castor, estava um pouco mais próxima do que o normal, causando sua aparência maior do que o normal, conhecida como superlua. Foto de amanhã: espaço aberto"
+    },
+    "media_type": "image",
+    "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
+    "hdurl": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
+    "copyright": null
+  },
+  {
     "date": "2026-11-02",
     "title": {
       "en": "NASA Science",
@@ -433,20 +448,5 @@
     "url": "https://apod.nasa.gov/apod/image/2609/Pelican_Killion_960.jpg",
     "hdurl": "https://apod.nasa.gov/apod/image/2609/Pelican_Killion_4800.jpg",
     "copyright": "Mark Killion"
-  },
-  {
-    "date": "2026-09-06",
-    "title": {
-      "en": "Pluto in Enhanced Color",
-      "pt": "Plutão em cores aprimoradas"
-    },
-    "explanation": {
-      "en": "Pluto is more colorful than we can see. Color data and high-resolution images of our Solar System's most famous dwarf planet, taken by the robotic New Horizons spacecraft during its flyby in 2015 July, have been digitally combined to give an enhanced-color view of this ancient world sporting an unexpectedly young surface. The featured enhanced color image is not only esthetically pretty but scientifically useful, making surface regions of differing chemical composition visually distinct. For example, the light-colored heart-shaped Tombaugh Regio on the lower right is clearly shown here to be divisible into two regions that are geologically different, with the leftmost lobe, Sputnik Planitia, also appearing unusually smooth. After Pluto, New Horizons continued on, shooting  past asteroid Arrokoth in 2019 with enough speed to escape our Solar System completely.",
-      "pt": "Plutão é mais colorido do que podemos ver. Dados coloridos e imagens de alta resolução do planeta anão mais famoso do nosso Sistema Solar, obtidos pela sonda robótica New Horizons durante o seu sobrevôo em julho de 2015, foram combinados digitalmente para fornecer uma visão colorida aprimorada deste mundo antigo que ostenta uma superfície inesperadamente jovem. A imagem colorida aprimorada apresentada não é apenas esteticamente bonita, mas também cientificamente útil, tornando visualmente distintas regiões de superfície com composições químicas diferentes. Por exemplo, o Tombaugh Regio, de cor clara e em forma de coração, no canto inferior direito, é claramente mostrado aqui como sendo divisível em duas regiões que são geologicamente diferentes, com o lobo mais à esquerda, o Sputnik Planitia, também parecendo incomumente liso. Depois de Plutão, a New Horizons continuou, passando pelo asteróide Arrokoth em 2019 com velocidade suficiente para escapar completamente do nosso Sistema Solar."
-    },
-    "media_type": "image",
-    "url": "https://apod.nasa.gov/apod/image/2609/PlutoEnhancedHiRes_NewHorizons_960.jpg",
-    "hdurl": "https://apod.nasa.gov/apod/image/2609/PlutoEnhancedHiRes_NewHorizons_5000.jpg",
-    "copyright": null
   }
 ]
